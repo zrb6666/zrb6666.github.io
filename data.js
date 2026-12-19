@@ -25,8 +25,8 @@ const SITE = {
   prompt: "whoami",                      // 首屏那行终端命令，可改成 "cat about.md"
   tagline: "技术宅改变世界",
   intro:
-    "高中在读，独立开发者。主要做 HarmonyOS NEXT 原生应用与桌面端工具，" +
-    "也参与团队项目的部分模块开发。",
+    "高中在读，独立开发者。主要写 HarmonyOS NEXT 原生应用和桌面端工具，" +
+    "也参与一些团队项目。",
   location: "贵州 · 贵阳",
   status: "OPEN TO COLLAB",              // 首屏状态标签
   avatarText: "T",
@@ -45,17 +45,17 @@ const SITE = {
     {
       featured: true,
       name: "Focus Guard · 鸿蒙端",
-      subtitle: "番茄钟 · 强制自律",
+      subtitle: "番茄钟 · 专注计时",
       year: "2026",
       status: "v1.0.2 · 已上架",
       desc:
-        "基于 HarmonyOS NEXT（API 12）原生开发的专注力管理应用。它把「想专心」变成「必须专心」：" +
-        "开启严格模式后，切走应用会被立刻拦截；所有专注时长都来自真实计时，不做任何虚假打卡。",
+        "用 HarmonyOS NEXT（API 12）原生写的专注 App。开了严格模式以后，" +
+        "一切到别的应用就会被拦回来；专注时长按实际计时算，没法手动补。",
       highlights: [
         "已在华为应用市场正式上架",
         "任务库：自定义任务、时长与休息节奏",
-        "严格模式：跳出即拦截，中途放弃不计入统计",
-        "真实统计：只记录实际专注时间",
+        "严格模式：跳出就拦截，中途放弃不计入统计",
+        "统计只算实际专注的时间",
         "ArkTS 原生实现，适配鸿蒙设计规范",
       ],
       cover: "assets/screenshots/focus-guard-harmony.webp",
@@ -70,8 +70,8 @@ const SITE = {
       year: "2026",
       status: "开源 · 独立发布",
       desc:
-        "Focus Guard 的电脑端与鸿蒙端是两个独立的应用，分别开发、分别发布。" +
-        "桌面端基于 Electron + Vue 3 构建，把番茄钟与专注流程搬到键盘鼠标场景。",
+        "Focus Guard 的电脑端，和鸿蒙端是两个独立的应用，分开做、分开发。" +
+        "用 Electron + Vue 3 写的番茄钟，把专注计时搬到电脑上。",
       highlights: [],
       cover: "", // 暂无截图；补图后填 assets/screenshots/focus-guard-desktop.webp
       demo: "",
@@ -82,18 +82,18 @@ const SITE = {
     },
     {
       name: "LX Focus",
-      subtitle: "专注锁 + 音乐播放，做成一件事",
+      subtitle: "专注锁 + 音乐播放",
       year: "2026",
       status: "v0.1.0 · 开源",
       desc:
-        "基于 LX Music 桌面版二次开发的专注工具。进入专注后应用会接管窗口与系统层交互，" +
-        "专注期间自动播放指定歌单、休息时切歌或静音；每次专注的时长、完成情况和" +
-        "「走神次数」都如实记录。设计取向是把分心的摩擦成本抬高，而不是造一个不可破解的笼子。",
+        "基于 LX Music 桌面版二次开发的专注工具。开专注后它会接管窗口和系统的一些操作，" +
+        "按你选的歌单放歌，休息时自动切歌或静音；每次的时长、完成情况和" +
+        "「走神次数」都会记下来。走神得麻烦一点，但也不搞关不掉的锁屏。",
       highlights: [
         "四层专注锁：窗口层（kiosk / 置顶 / 夺焦）、快捷键层、原生进程层、解锁码",
         "原生 C# 辅助进程吞掉 Win 键与 Alt+Tab，非 Windows 平台自动降级",
         "专注界面：环形计时、多轮循环、7 天柱状图与最近会话",
-        "如实列出「已生效」与「无法防护」两组项目，不假装封死一切",
+        "界面里分「已生效」和「无法防护」两组列出，防得住什么、防不住什么都写清楚",
       ],
       cover: "assets/screenshots/lx-focus.webp",
       demo: "",
@@ -108,11 +108,11 @@ const SITE = {
       year: "2026",
       status: "团队项目",
       desc:
-        "面向班级大屏的课表信息显示工具，基于 .NET + Avalonia 构建，支持 Windows / Linux / macOS。" +
-        "自动显示当前课程、上下课提醒与多周轮换课表，可用组件、主题和插件扩展。" +
-        "项目自 2023 年起持续迭代，已有三周年回顾短片与 ClassIsland 2 宣传片。" +
-        "我参与团队开发，提交了其中一部分代码。",
-      highlights: ["团队协作开发，参与部分模块的代码提交", "官方三周年回顾短片与 ClassIsland 2 宣传片"],
+        "班级大屏上用的课表软件，用 .NET + Avalonia 写的，Windows / Linux / macOS 都能跑。" +
+        "会自动显示当前课程、上下课提醒和多周轮换的课表，也能装组件、换主题、加插件。" +
+        "这是团队项目，从 2023 年做到现在，出过三周年回顾短片和 ClassIsland 2 宣传片；" +
+        "我在里面写一部分代码。",
+      highlights: ["团队项目，我写其中一部分", "有三周年回顾短片和 ClassIsland 2 宣传片"],
       cover: "assets/screenshots/classisland.webp",
       demo: "https://www.classisland.tech/",
       demoLabel: "官网",
@@ -193,7 +193,7 @@ const SITE = {
     {
       time: "2026", date: "2026.08.10", tag: "项目",
       title: "Focus Guard 上架华为应用市场",
-      desc: "v1.0.2 正式上架；严格模式、违规拦截，专注时长只记真实计时。",
+      desc: "v1.0.2 正式上架；开了严格模式就切不走，时长按实际计时。",
       image: "assets/screenshots/appgallery-stats.webp",
       imageAlt: "华为应用市场后台数据：有效曝光 1.75 万、详情页访问 760",
     },
@@ -210,7 +210,7 @@ const SITE = {
     {
       time: "2025", tag: "里程碑",
       title: "开始独立开发",
-      desc: "成为 AGC 实名开发者，从第一行 ArkTS 开始，独立完成应用的设计、开发与发布。",
+      desc: "注册了 AGC 实名开发者，从 ArkTS 写起，自己写完、自己发。",
     },
     {
       time: "2023", tag: "竞赛",
