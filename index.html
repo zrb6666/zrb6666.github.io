@@ -664,7 +664,7 @@ main,header,footer{position:relative;z-index:2}
         <div class="sec-kicker"><b>02 / 06</b> SELECTED WORKS</div>
         <h2 class="sec-title">在做<em>什么</em></h2>
       </div>
-      <div class="sec-side">从想法到上架，多数项目独立走完需求、设计、开发与发布的完整流程。</div>
+      <div class="sec-side">大多数项目是一个人做的；ClassIsland 是团队项目。</div>
     </div>
     <div class="works-grid" id="worksGrid"></div>
   </section>
@@ -674,15 +674,15 @@ main,header,footer{position:relative;z-index:2}
     <div class="sec-head reveal">
       <div>
         <div class="sec-kicker"><b>03 / 06</b> TIMELINE</div>
-        <h2 class="sec-title">一路<em>走来</em></h2>
+        <h2 class="sec-title">时间<em>线</em></h2>
       </div>
-      <div class="sec-side">每个节点，都是一次把想法真正跑起来的尝试。</div>
+      <div class="sec-side">按时间倒着排。</div>
     </div>
     <div class="news">
       <div class="news-list" id="newsList"></div>
       <div class="news-aside reveal d2">
         <div class="big" id="tlSpan">2024<br>2026</div>
-        <p>从 2023 年的省级竞赛，到 2026 年应用上架；中间有开源项目、开发者认证，还有一款网页 Galgame。</p>
+        <p>2023 年参加比赛，2025 年开始做应用，2026 年上架、开源、考证。</p>
         <div class="dotline"><i></i><i></i><i></i><i></i></div>
       </div>
     </div>
@@ -693,9 +693,9 @@ main,header,footer{position:relative;z-index:2}
     <div class="sec-head reveal">
       <div>
         <div class="sec-kicker"><b>04 / 06</b> CERTIFICATIONS</div>
-        <h2 class="sec-title">认证与<em>认可</em></h2>
+        <h2 class="sec-title">拿到的<em>证书</em></h2>
       </div>
-      <div class="sec-side">证书原件与验证入口，点开可放大。</div>
+      <div class="sec-side">点开能看原件，最后一张带验证链接。</div>
     </div>
     <div class="certs-grid" id="certsGrid"></div>
     <div class="cert-foot reveal"><span><b>VERIFIED</b> / <span id="certCount">03</span> ITEMS &nbsp;·&nbsp; HARMONYOS · MICROSOFT · AI</span><span>点击任意卡片查看证书原图 ↗</span></div>
@@ -708,7 +708,7 @@ main,header,footer{position:relative;z-index:2}
         <div class="sec-kicker"><b>05 / 06</b> ABOUT / TOOLBOX</div>
         <h2 class="sec-title">关于<em>我</em></h2>
       </div>
-      <div class="sec-side">写代码的出发点很简单：先解决自己的问题，再看有没有人也需要。</div>
+      <div class="sec-side">大多是自己先要用，才动手写的。</div>
     </div>
     <div class="about">
       <div class="reveal">
@@ -718,7 +718,7 @@ main,header,footer{position:relative;z-index:2}
       </div>
       <div class="stack-box reveal d2">
         <div id="stackRows"></div>
-        <p class="stack-note">常用协作工具：DeepSeek。它参与需求梳理、代码审查与文档撰写；设计与最终决策仍由我完成。</p>
+        <p class="stack-note">平时用 DeepSeek 帮忙理需求、查代码、写文档，最后拍板的还是我。</p>
       </div>
     </div>
   </section>
@@ -730,7 +730,7 @@ main,header,footer{position:relative;z-index:2}
   <div class="footer-word" aria-hidden="true">THERE BE</div>
   <div class="footer-in">
     <div class="footer-tag">06 / 06 &nbsp;·&nbsp; GET IN TOUCH</div>
-    <h2>一起做点<em>有意思的</em></h2>
+    <h2>有想法就<em>来聊</em></h2>
     <div class="footer-sub">OPEN TO COLLAB &nbsp;·&nbsp; 贵州 · 贵阳</div>
     <div class="contact-row" id="contactRow"></div>
     <div class="footer-bot">
@@ -838,7 +838,7 @@ main,header,footer{position:relative;z-index:2}
   }).join('');
 
   /* ---------- 关于 ---------- */
-  $('#aboutLead').innerHTML = '高中在读，<em>独立开发者</em>。<br>把想法，送到应用市场。';
+  $('#aboutLead').innerHTML = '高中在读，<em>独立开发者</em>。<br>写应用，也写点小工具。';
   $('#aboutIntro').textContent = S.intro.replace(/^高中在读，独立开发者。/, '');
   $('#statsGrid').innerHTML = S.stats.map(function (s) {
     return '<div class="stat"><b>' + esc(s.v) + '</b><span>' + esc(s.k) + '</span></div>';
