@@ -34,7 +34,7 @@ const SITE = {
   /* ---------- 首屏数据条 ---------- */
   stats: [
     { k: "since", v: "2025" },
-    { k: "projects", v: "4" },
+    { k: "projects", v: "5" },
     { k: "released", v: "1 app" },
     { k: "certs", v: "3" },
   ],
@@ -123,6 +123,29 @@ const SITE = {
         { label: "CI2 宣传片", href: "https://www.bilibili.com/video/BV1SYZyBDEXJ/", icon: "link" },
       ],
     },
+    {
+      name: "Skylark Music",
+      subtitle: "桌面音乐播放器 · 网易云风格",
+      year: "2026",
+      status: "v1.1.0 · Windows 安装版",
+      desc:
+        "基于 LX Music v2.12.7 二次开发的桌面播放器，界面照着网易云音乐的样式重做。" +
+        "加了发现音乐页和播放列表抽屉：歌单能拖拽排序、右键直接插队或置顶，" +
+        "播放页有旋转封面和歌词黑胶。搜索、歌单、下载、桌面歌词这些核心功能都保留，" +
+        "数据目录独立，不会碰 LX Music 原版的配置。",
+      highlights: [
+        "发现音乐页：推荐歌单、四大榜单 Top5、热搜词、一键随机播放",
+        "播放列表抽屉：拖拽排序、右键菜单、稍后播放队列管理",
+        "网易云红主题，播放页旋转黑胶唱片",
+        "独立数据目录，提供 Windows 安装版",
+      ],
+      cover: "assets/screenshots/skylark-music.webp",
+      demo: "",
+      stack: ["Electron", "Vue 3", "TypeScript"],
+      links: [
+        { label: "GitHub", href: "https://github.com/zrb6666/skylark-music", icon: "github" },
+      ],
+    },
   ],
 
   /* ---------- 认证 ---------- */
@@ -170,6 +193,11 @@ const SITE = {
      image 配图（可选；极客版 / 米哈游版显示缩略图，点击放大）
      顺序：由近到远 */
   timeline: [
+    {
+      time: "2026", date: "2026.12.31", tag: "项目",
+      title: "Skylark Music 开源",
+      desc: "基于 LX Music 二次开发的网易云风格播放器，发布 v1.1.0 Windows 安装版。",
+    },
     {
       time: "2026", date: "2026.11.07", tag: "认证",
       title: "微软基础 C# 开发者认证",
