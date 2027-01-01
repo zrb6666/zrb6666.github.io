@@ -777,12 +777,13 @@ main,header,footer{position:relative;z-index:2}
     '<div class="card-visual v-phone"><img src="assets/screenshots/focus-guard-harmony.webp" alt="Focus Guard 鸿蒙端真机截图"></div>',
     '<div class="card-visual v-window"><div class="win"><div class="bar"><i></i><i></i><i></i></div><div class="code"><b>const</b> win = <u>new BrowserWindow</u>({<br>&nbsp;&nbsp;width: 1180, height: 760,<br>&nbsp;&nbsp;<b>strictMode</b>: <u>true</u><br>});<br><br><b>const</b> timer = <u>createPomodoro</u>({<br>&nbsp;&nbsp;focus: 25 * 60, break: 5 * 60<br>});<br><br>timer.<b>start</b>(); <span style="color:#5c6b85">// ship it</span></div></div></div>',
     '<div class="card-visual v-shot"><img src="assets/screenshots/lx-focus.webp" alt="LX Focus 桌面端截图"></div>',
-    '<div class="card-visual v-shot v-ci-shot"><img src="' + esc((S.projects[3] && S.projects[3].cover) || 'assets/screenshots/classisland.webp') + '" alt="ClassIsland 三周年回顾短片画面"></div>'
+    '<div class="card-visual v-shot v-ci-shot"><img src="' + esc((S.projects[3] && S.projects[3].cover) || 'assets/screenshots/classisland.webp') + '" alt="ClassIsland 三周年回顾短片画面"></div>',
+    '<div class="card-visual v-shot v-ci-shot"><img src="' + esc((S.projects[4] && S.projects[4].cover) || 'assets/screenshots/skylark-music.webp') + '" alt="Skylark Music 发现音乐页截图"></div>'
   ];
 
   $('#worksGrid').innerHTML = S.projects.map(function (p, i) {
     var wide = p.featured ? ' wide' : '';
-    var ciCls = (i === 3) ? ' ci-card' : '';
+    var ciCls = (i === 3 || i === 4) ? ' ci-card' : '';
     var links = [];
     if (p.demo) links.push('<a class="primary" href="' + esc(p.demo) + '" target="_blank" rel="noopener">' + esc(p.demoLabel || '在线演示') + ' <span class="arrow">↗</span></a>');
     (p.links || []).forEach(function (l) {
